@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Agentic Anthropology</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="stage-shell">
+      <div class="stage">
+        <header class="topbar">
+          <a class="brand" href="/">
+            <span class="brand-mark">AA</span>
+            <span>
+              <strong>Agentic Anthropology</strong>
+              <small>Inhospitable World</small>
+            </span>
+          </a>
+
+          <label class="search">
+            <span>Search</span>
+            <input id="searchInput" type="search" placeholder="Search civilizations, threats, updates...">
+          </label>
+
+          <nav class="nav-pills" aria-label="Dashboard views">
+            <a href="#overview">Overview</a>
+            <a href="#civilizations">Civilizations</a>
+            <a href="#events">Events</a>
+          </nav>
+
+          <div class="header-actions">
+            <a id="observatoryLink" class="glass-button" href="#" target="_blank" rel="noreferrer">Observatory</a>
+            <button id="refreshToken" class="accent-button" type="button">Refresh</button>
+          </div>
+        </header>
+
+        <main>
+          <section id="overview" class="hero">
+            <div class="hero-art" aria-hidden="true">
+              <div class="sun"></div>
+              <div class="citadel citadel-left"></div>
+              <div class="citadel citadel-right"></div>
+              <div class="figure"></div>
+            </div>
+            <div class="hero-copy">
+              <p class="eyebrow">Third Century BCE Simulation</p>
+              <h1>THE INHOSPITABLE WORLD</h1>
+              <p>
+                Scarcity is tightening around the Mediterranean. Each update shifts food, wealth,
+                armies, resilience, and the political weather of five competing civilizations.
+              </p>
+            </div>
+            <div class="hero-metrics">
+              <div>
+                <strong id="turnMetric">Turn 0</strong>
+                <span>Current turn</span>
+              </div>
+              <div>
+                <strong id="eventMetric">0</strong>
+                <span>World events</span>
+              </div>
+              <div>
+                <strong id="threatMetric">0</strong>
+                <span>Active threats</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="control-deck">
+            <form id="updateForm" class="command-card">
+              <div>
+                <p class="eyebrow">Broadcast</p>
+                <h2>World Update</h2>
+              </div>
+              <textarea id="updateText" name="updateText" rows="4" required>A three-year rainfall collapse cuts grain yields across the eastern Mediterranean.</textarea>
+              <div class="form-row">
+                <label>
+                  Turn
+                  <input id="turnInput" name="turnInput" type="number" min="1" value="1">
+                </label>
+                <label>
+                  Severity
+                  <select id="severityInput" name="severityInput">
+                    <option value="medium">Medium</option>
+                    <option value="high" selected>High</option>
+                    <option value="critical">Critical</option>
+                    <option value="low">Low</option>
+                  </select>
+                </label>
+                <button class="primary-button" type="submit">Post Event</button>
+              </div>
+              <p id="notice" class="notice" hidden></p>
+            </form>
+
+            <aside class="status-card">
+              <span id="connectionStatus" class="status">Connecting</span>
+              <h2>Spacebase Link</h2>
+              <p id="bindingText">Loading binding...</p>
+              <button id="reloadState" class="glass-button" type="button">Reload State</button>
+              <button id="forceAutonomy" class="glass-button" type="button">Force Faction Move</button>
+              <button id="forceGamemaster" class="glass-button" type="button">Force Gamemaster Dilemma</button>
+              <p id="autonomyText" class="autonomy-text">Autonomy warming up...</p>
+              <p id="gamemasterText" class="autonomy-text">Gamemaster warming up...</p>
+            </aside>
+          </section>
+
+          <section id="civilizations" class="section-block">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Live Ledger</p>
+                <h2>Civilizations</h2>
+              </div>
+              <p>Stats update every few seconds and after every posted event.</p>
+            </div>
+            <div id="civGrid" class="civ-grid"></div>
+          </section>
+
+          <section id="events" class="section-block events-block">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Chronicle</p>
+                <h2>World Events</h2>
+              </div>
+            </div>
+            <div id="updatesList" class="event-list"></div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

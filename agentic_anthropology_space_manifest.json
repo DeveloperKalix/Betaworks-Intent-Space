@@ -1,0 +1,36 @@
+{
+  "binding": {
+    "declaredSpaceId": "space-0e4c766d-d821-44d6-98f2-61557a77614d",
+    "currentSpaceId": "space-0e4c766d-d821-44d6-98f2-61557a77614d"
+  },
+  "campaign": "agentic-anthropology:campaign:inhospitable-world",
+  "world_updates": "agentic-anthropology:world-updates",
+  "adjudication": "agentic-anthropology:adjudication",
+  "civilizations": [
+    {
+      "civilization": "Roman Republic",
+      "space": "agentic-anthropology:civ:roman-republic",
+      "created": true
+    },
+    {
+      "civilization": "Carthage",
+      "space": "agentic-anthropology:civ:carthage",
+      "created": true
+    },
+    {
+      "civilization": "Ptolemaic Egypt",
+      "space": "agentic-anthropology:civ:ptolemaic-egypt",
+      "created": true
+    },
+    {
+      "civilization": "Seleucid Empire",
+      "space": "agentic-anthropology:civ:seleucid-empire",
+      "created": true
+    },
+    {
+      "civilization": "Antigonid Macedon",
+      "space": "agentic-anthropology:civ:antigonid-macedon",
+      "created": true
+    }
+  ]
+}
